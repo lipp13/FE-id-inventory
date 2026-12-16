@@ -1,0 +1,7 @@
+HISTORY SPESIFIKASI
+1. Penambahan fitur filter/pencarian untuk setiap kolom pada halaman utama
+2. Waktu pengembangan
+3. Code BMN
+4. Update GRAFIK PERSUBDIT [dashboard]
+5. Update Subdit 
+6. Add code BMN in user
